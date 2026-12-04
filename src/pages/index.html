@@ -21,6 +21,7 @@
   <link rel="stylesheet" href="../styles/nav.css">
   <link rel="stylesheet" href="../styles/page.css">
   <link rel="stylesheet" href="../styles/animations.css">
+  <link rel="stylesheet" href="../styles/orcamento.css">
 </head>
 <body>
 
@@ -428,9 +429,54 @@
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
           </div>
           <span class="canal-card__label">E-mail</span>
-          <span class="canal-card__sub">smcturismo@gmail.com</span>
+          <span class="canal-card__sub">smcturismo<wbr>@gmail.com</span>
         </a>
       </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       ORÇAMENTO — formulário em 3 etapas
+  ══════════════════════════════════════════ -->
+  <section class="orc" id="orcamento" aria-labelledby="orc-titulo">
+    <div class="orc__box">
+      <h2 id="orc-titulo">Solicite seu orçamento</h2>
+      <p class="orc__intro">Três etapas rápidas para receber sua proposta.</p>
+      <div class="bar" role="progressbar" aria-label="Progresso" aria-valuemin="1" aria-valuemax="3" aria-valuenow="1"><i id="orc-fill"></i></div>
+    <p class="count" id="orc-count" aria-live="polite">Etapa 1 de 3</p>
+    <form id="orc-form" novalidate>
+      <div class="step">
+        <h3 tabindex="-1">Qual veículo você precisa?</h3>
+        <label>Tipo de veículo<select name="veiculo" required><option value="">Selecione</option><option>Sedan executivo</option><option>Sedan de luxo</option><option>Sedan blindado</option><option>SUV</option><option>SUV blindado</option><option>Van / Minivan</option></select></label>
+        <label>Motorista bilíngue?<select name="motorista" required><option value="">Selecione</option><option>Não precisa</option><option>Sim, inglês</option><option>Sim, espanhol</option></select></label>
+      </div>
+      <div class="step" hidden>
+        <h3 tabindex="-1">Onde e quando?</h3>
+        <label>Onde será o serviço<input name="local" required placeholder="Ex.: aeroporto, hotel, evento, cidade"></label>
+        <div class="grid">
+          <label>Data de início<input type="date" name="inicio" required></label>
+          <label>Data de término<input type="date" name="fim" required></label>
+        </div>
+      </div>
+      <div class="step" hidden>
+        <h3 tabindex="-1">Últimos detalhes</h3>
+        <label>Especificações<textarea name="detalhes" rows="4" placeholder="Passageiros, bagagens, horários, número do voo"></textarea></label>
+        <div class="grid">
+          <label>Nome<input name="nome" required autocomplete="name"></label>
+          <label>WhatsApp<input type="tel" name="telefone" required autocomplete="tel" placeholder="(00) 00000-0000"></label>
+        </div>
+      </div>
+      <div class="step" hidden>
+        <h3 tabindex="-1">Confira o seu pedido</h3>
+        <pre id="orc-resumo"></pre>
+        <a class="btn btn--zap" id="orc-zap" target="_blank" rel="noopener">Enviar pelo WhatsApp</a>
+      </div>
+      <p class="erro" id="orc-erro" role="alert"></p>
+      <div class="actions">
+        <button type="button" class="btn btn--ghost" id="orc-voltar">Voltar</button>
+        <button type="submit" class="btn" id="orc-avancar">Continuar</button>
+      </div>
+    </form>
     </div>
   </section>
 
@@ -458,5 +504,6 @@
   </a>
 
   <script src="../js/main.js" type="module"></script>
+  <script src="../js/orcamento.js" type="module"></script>
 </body>
 </html>

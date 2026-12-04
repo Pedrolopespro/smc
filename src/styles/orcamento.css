@@ -1,0 +1,36 @@
+/* Foto de fundo do bloco de contato desfocada */
+#contato .cta-hero__bg { overflow: hidden; }
+#contato .cta-hero__bg img { filter: blur(6px); transform: scale(1.06); }
+
+.orc { background: var(--bg-base); color: var(--text-primary); padding: 80px 20px; scroll-margin-top: 80px; }
+.orc [hidden] { display: none !important; }
+.orc__box { max-width: 680px; margin: 0 auto; padding: 40px 24px; background: var(--bg-surface); border: 1px solid var(--border-medium); border-radius: var(--radius-lg); }
+.orc h2 { text-align: center; margin-bottom: 8px; font-size: clamp(26px, 3.5vw, 40px); font-weight: 600; line-height: 1.15; }
+.orc__intro { text-align: center; color: var(--text-muted); margin-bottom: 32px; }
+.orc .bar{height:4px;background:var(--bg-subtle);border-radius:4px;overflow:hidden}
+.orc .bar i{display:block;height:100%;width:33%;background:var(--color-gold);transition:width .4s}
+.orc .count{color:var(--text-muted);font-size:14px;margin:12px 0 24px}
+.orc .step{display:flex;flex-direction:column;gap:20px;animation:in .4s ease}
+@keyframes in{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.orc .step{animation:none}}
+.orc h3{font-size:28px;font-weight:600;outline:none}
+.orc .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+.orc label{display:flex;flex-direction:column;gap:8px;font-size:14px;color:var(--text-secondary);min-width:0}
+.orc input,.orc select,.orc textarea{width:100%;min-height:48px;padding:12px 14px;background:var(--bg-elevated);border:1px solid var(--border-medium);border-radius:var(--radius-md);color:#fff;font:inherit;font-size:16px;color-scheme:dark}
+.orc pre{white-space:pre-wrap;font:inherit;line-height:1.8;background:var(--bg-surface);border:1px solid var(--border-medium);border-radius:var(--radius-md);padding:20px}
+.orc .erro{color:#ff9b8f;font-size:14px;min-height:20px;margin:16px 0 8px}
+.orc .actions{display:flex;gap:12px;justify-content:space-between}
+.orc .btn{min-height:52px;padding:0 28px;border:1px solid var(--color-gold);border-radius:var(--radius-md);background:var(--color-gold);color:#111;font:inherit;font-weight:600;cursor:pointer;margin-left:auto;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+.orc .btn--ghost{background:none;color:#fff;border-color:var(--border-strong);margin-left:0}
+.orc .btn--zap{margin:0;background:var(--color-whatsapp);border-color:var(--color-whatsapp)}
+
+/* Contatos: três blocos lado a lado e centralizados */
+#contato .cta-hero__content { max-width: 760px; text-align: center; }
+#contato .contato-canais { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+#contato .canal-card { min-width: 0; width: 100%; }
+#contato .canal-card__sub { max-width: 100%; overflow-wrap: anywhere; text-align: center; }
+@media (max-width: 600px) {
+  #contato .contato-canais { gap: 8px; }
+  #contato .canal-card { padding: 20px 6px; }
+  #contato .canal-card__sub { font-size: 11px; line-height: 1.4; }
+}
