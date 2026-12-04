@@ -39,7 +39,6 @@ function resumo() {
   return [
     `Veículo: ${d.veiculo}`,
     `Motorista bilíngue: ${d.motorista}`,
-    `Origem: ${d.origem}  →  Destino: ${d.destino}`,
     `Local do serviço: ${d.local}`,
     `Datas: ${data(d.inicio)} a ${data(d.fim)}`,
     `Especificações: ${d.detalhes.trim() || '—'}`,

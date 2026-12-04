@@ -19,15 +19,11 @@
     <form id="form" novalidate>
       <section class="step">
         <h1 tabindex="-1">Qual veículo você precisa?</h1>
-        <fieldset><legend>Tipo de veículo</legend><div class="opts"><label class="opt"><input type="radio" name="veiculo" value="Sedan executivo" required><span><b>Sedan executivo</b><small>Corolla, Lexus ES 300</small></span></label><label class="opt"><input type="radio" name="veiculo" value="Sedan de luxo" required><span><b>Sedan de luxo</b><small>Mercedes S560, BMW Série 7</small></span></label><label class="opt"><input type="radio" name="veiculo" value="SUV" required><span><b>SUV</b><small>Escalade, Commander, SW4</small></span></label><label class="opt"><input type="radio" name="veiculo" value="Van / Minivan" required><span><b>Van / Minivan</b><small>Mercedes Vito, Kia Carnival</small></span></label></div></fieldset>
-        <fieldset><legend>Motorista bilíngue?</legend><div class="opts"><label class="opt"><input type="radio" name="motorista" value="Não precisa" required><span><b>Não precisa</b><small>Motorista em português</small></span></label><label class="opt"><input type="radio" name="motorista" value="Sim, inglês" required><span><b>Sim, inglês</b><small>Motorista bilíngue</small></span></label><label class="opt"><input type="radio" name="motorista" value="Sim, espanhol" required><span><b>Sim, espanhol</b><small>Motorista bilíngue</small></span></label></div></fieldset>
+        <label>Tipo de veículo<select name="veiculo" required><option value="">Selecione</option><option>Sedan executivo</option><option>Sedan de luxo</option><option>Sedan blindado</option><option>SUV</option><option>SUV blindado</option><option>Van / Minivan</option></select></label>
+        <label>Motorista bilíngue?<select name="motorista" required><option value="">Selecione</option><option>Não precisa</option><option>Sim, inglês</option><option>Sim, espanhol</option></select></label>
       </section>
       <section class="step" hidden>
-        <h1 tabindex="-1">Para onde e quando?</h1>
-        <div class="grid">
-          <label>Vindo de qual estado<select name="origem" required><option value="">Selecione</option><option>AC</option><option>AL</option><option>AP</option><option>AM</option><option>BA</option><option>CE</option><option>DF</option><option>ES</option><option>GO</option><option>MA</option><option>MT</option><option>MS</option><option>MG</option><option>PA</option><option>PB</option><option>PR</option><option>PE</option><option>PI</option><option>RJ</option><option>RN</option><option>RS</option><option>RO</option><option>RR</option><option>SC</option><option>SP</option><option>SE</option><option>TO</option><option>Fora do Brasil</option></select></label>
-          <label>Indo para qual estado<select name="destino" required><option value="">Selecione</option><option>AC</option><option>AL</option><option>AP</option><option>AM</option><option>BA</option><option>CE</option><option>DF</option><option>ES</option><option>GO</option><option>MA</option><option>MT</option><option>MS</option><option>MG</option><option>PA</option><option>PB</option><option>PR</option><option>PE</option><option>PI</option><option>RJ</option><option>RN</option><option>RS</option><option>RO</option><option>RR</option><option>SC</option><option>SP</option><option>SE</option><option>TO</option><option>Fora do Brasil</option></select></label>
-        </div>
+        <h1 tabindex="-1">Onde e quando?</h1>
         <label>Onde será o serviço<input name="local" required placeholder="Ex.: aeroporto, hotel, evento, cidade"></label>
         <div class="grid">
           <label>Data de início<input type="date" name="inicio" required></label>

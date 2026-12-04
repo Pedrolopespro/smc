@@ -11,16 +11,8 @@ body{background:var(--bg-base);color:var(--text-primary);font-family:var(--font-
 @keyframes in{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){.step{animation:none}}
 h1{font-size:28px;font-weight:600;outline:none}
-fieldset{border:0}
-legend{margin-bottom:12px;font-weight:500}
-.opts,.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
 label{display:flex;flex-direction:column;gap:8px;font-size:14px;color:var(--text-secondary);min-width:0}
-.opt{position:relative;cursor:pointer}
-.opt input{position:absolute;opacity:0;width:1px;height:1px;min-height:0;pointer-events:none}
-.opt span{display:flex;flex-direction:column;gap:4px;height:100%;padding:14px 16px;background:var(--bg-elevated);border:1px solid var(--border-medium);border-radius:var(--radius-md);color:#fff;font-size:15px}
-.opt small{color:var(--text-muted);font-size:13px}
-.opt input:checked+span{border-color:var(--color-gold);background:#2a2418}
-.opt input:focus-visible+span{outline:2px solid var(--color-gold-light);outline-offset:2px}
 input,select,textarea{width:100%;min-height:48px;padding:12px 14px;background:var(--bg-elevated);border:1px solid var(--border-medium);border-radius:var(--radius-md);color:#fff;font:inherit;font-size:16px;color-scheme:dark}
 pre{white-space:pre-wrap;font:inherit;line-height:1.8;background:var(--bg-surface);border:1px solid var(--border-medium);border-radius:var(--radius-md);padding:20px}
 .erro{color:#ff9b8f;font-size:14px;min-height:20px;margin:16px 0 8px}
