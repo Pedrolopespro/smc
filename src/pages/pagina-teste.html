@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Página de teste — Orçamento SMC</title>
+  <link rel="icon" href="/favicon.png">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles/tokens.css">
+  <link rel="stylesheet" href="../styles/orcamento-teste.css">
+</head>
+<body>
+  <div class="aviso">Página de teste · uso interno para aprovação</div>
+  <main class="wrap">
+    <img class="logo" src="../assets/images/logo-white.png" alt="SMC Turismo e Locadora">
+    <div class="bar" role="progressbar" aria-label="Progresso" aria-valuemin="1" aria-valuemax="3" aria-valuenow="1"><i id="fill"></i></div>
+    <p class="count" id="count" aria-live="polite">Etapa 1 de 3</p>
+    <form id="form" novalidate>
+      <section class="step">
+        <h1 tabindex="-1">Qual veículo você precisa?</h1>
+        <fieldset><legend>Tipo de veículo</legend><div class="opts"><label class="opt"><input type="radio" name="veiculo" value="Sedan executivo" required><span><b>Sedan executivo</b><small>Corolla, Lexus ES 300</small></span></label><label class="opt"><input type="radio" name="veiculo" value="Sedan de luxo" required><span><b>Sedan de luxo</b><small>Mercedes S560, BMW Série 7</small></span></label><label class="opt"><input type="radio" name="veiculo" value="SUV" required><span><b>SUV</b><small>Escalade, Commander, SW4</small></span></label><label class="opt"><input type="radio" name="veiculo" value="Van / Minivan" required><span><b>Van / Minivan</b><small>Mercedes Vito, Kia Carnival</small></span></label></div></fieldset>
+        <fieldset><legend>Motorista bilíngue?</legend><div class="opts"><label class="opt"><input type="radio" name="motorista" value="Não precisa" required><span><b>Não precisa</b><small>Motorista em português</small></span></label><label class="opt"><input type="radio" name="motorista" value="Sim, inglês" required><span><b>Sim, inglês</b><small>Motorista bilíngue</small></span></label><label class="opt"><input type="radio" name="motorista" value="Sim, espanhol" required><span><b>Sim, espanhol</b><small>Motorista bilíngue</small></span></label></div></fieldset>
+      </section>
+      <section class="step" hidden>
+        <h1 tabindex="-1">Para onde e quando?</h1>
+        <div class="grid">
+          <label>Vindo de qual estado<select name="origem" required><option value="">Selecione</option><option>AC</option><option>AL</option><option>AP</option><option>AM</option><option>BA</option><option>CE</option><option>DF</option><option>ES</option><option>GO</option><option>MA</option><option>MT</option><option>MS</option><option>MG</option><option>PA</option><option>PB</option><option>PR</option><option>PE</option><option>PI</option><option>RJ</option><option>RN</option><option>RS</option><option>RO</option><option>RR</option><option>SC</option><option>SP</option><option>SE</option><option>TO</option><option>Fora do Brasil</option></select></label>
+          <label>Indo para qual estado<select name="destino" required><option value="">Selecione</option><option>AC</option><option>AL</option><option>AP</option><option>AM</option><option>BA</option><option>CE</option><option>DF</option><option>ES</option><option>GO</option><option>MA</option><option>MT</option><option>MS</option><option>MG</option><option>PA</option><option>PB</option><option>PR</option><option>PE</option><option>PI</option><option>RJ</option><option>RN</option><option>RS</option><option>RO</option><option>RR</option><option>SC</option><option>SP</option><option>SE</option><option>TO</option><option>Fora do Brasil</option></select></label>
+        </div>
+        <label>Onde será o serviço<input name="local" required placeholder="Ex.: aeroporto, hotel, evento, cidade"></label>
+        <div class="grid">
+          <label>Data de início<input type="date" name="inicio" required></label>
+          <label>Data de término<input type="date" name="fim" required></label>
+        </div>
+      </section>
+      <section class="step" hidden>
+        <h1 tabindex="-1">Últimos detalhes</h1>
+        <label>Especificações<textarea name="detalhes" rows="4" placeholder="Passageiros, bagagens, horários, número do voo"></textarea></label>
+        <div class="grid">
+          <label>Nome<input name="nome" required autocomplete="name"></label>
+          <label>WhatsApp<input type="tel" name="telefone" required autocomplete="tel" placeholder="(00) 00000-0000"></label>
+        </div>
+      </section>
+      <section class="step" hidden>
+        <h1 tabindex="-1">Confira o seu pedido</h1>
+        <pre id="resumo"></pre>
+        <a class="btn btn--zap" id="zap" target="_blank" rel="noopener">Enviar pelo WhatsApp</a>
+      </section>
+      <p class="erro" id="erro" role="alert"></p>
+      <div class="actions">
+        <button type="button" class="btn btn--ghost" id="voltar">Voltar</button>
+        <button type="submit" class="btn" id="avancar">Continuar</button>
+      </div>
+    </form>
+  </main>
+  <script src="../js/orcamento-teste.js" type="module"></script>
+</body>
+</html>

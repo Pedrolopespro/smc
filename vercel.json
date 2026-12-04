@@ -3,6 +3,7 @@
   "outputDirectory": "dist",
   "rewrites": [
     { "source": "/", "destination": "/pages/index.html" },
-    { "source": "/servicos", "destination": "/pages/servicos.html" }
+    { "source": "/servicos", "destination": "/pages/servicos.html" },
+    { "source": "/pagina-teste", "destination": "/pages/pagina-teste.html" }
   ]
 }

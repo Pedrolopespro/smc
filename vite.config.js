@@ -13,6 +13,7 @@ export default defineConfig({
       input: {
         main: resolve(projectRoot, 'pages/index.html'),
         servicos: resolve(projectRoot, 'pages/servicos.html'),
+        paginaTeste: resolve(projectRoot, 'pages/pagina-teste.html'),
       },
     },
   },
